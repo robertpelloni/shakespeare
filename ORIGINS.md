@@ -152,3 +152,20 @@ the same translations most Kindle classics editions carry. The
 base ruling and the slot confirmation remain Robert's
 (widget 84f8a6f4); the Kindle ownership is recorded here as
 fact, not treated as that confirmation.
+
+## DECISION — base text and slot (Dec 21, 2026)
+
+**DECIDED** by Robert (main chat, Dec 21, 2026 ~04:20 EST,
+widget-84f8a6f4): "Confirm both bases — Butler for Homer,
+Gutenberg Globe for Shakespeare."
+
+- **Base: the Globe-lineage text as carried by Project
+  Gutenberg's Complete Works (#100)**, the §3 recommendation,
+  confirmed as recommended. The copyrighted modern editions
+  (Folger / Oxford / Arden) remain excluded as bases.
+- **Slot: with the giants** (Rigveda, Pali Nikayas,
+  Mahabharata), staged internally by genre, as recommended.
+- Robert's Kindle edition stands as his reference/reading
+  copy alongside (ownership note above). Nothing generates
+  until the slot arrives; the slot now executes without a
+  further ruling.
